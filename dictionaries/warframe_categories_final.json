@@ -1,0 +1,77 @@
+{
+  "Mods": {
+    "Warframe": {
+      "Core": {},
+      "Exilus": {},
+      "Aura": {},
+      "Nightmare": {},
+      "Corrupted": {},
+      "Augments": {}
+    },
+    "Weapons": {
+      "Melee": {
+        "Stances": {},
+        "Core": {},
+        "Nightmare": {},
+        "DualStat": {},
+        "Corrupted": {}
+      },
+      "Primary": {
+        "Rifle": {
+          "Core": {},
+          "Nightmare": {},
+          "DualStat": {},
+          "Corrupted": {}
+        },
+        "Sniper": {
+          "Core": {},
+          "Corrupted": {}
+        },
+        "Shotgun": {
+          "Core": {},
+          "Corrupted": {},
+          "Nightmare": {},
+          "DualStat": {}
+        }
+      },
+      "Secondary": {
+        "Core": {},
+        "Nightmare": {},
+        "DualStat": {},
+        "Corrupted": {}
+      }
+    },
+    "Companions": {},
+    "Vehicles": {
+      "Archwing": {},
+      "Archgun": {},
+      "Necramech": {},
+      "Archmelee": {},
+      "K-Drive": {}
+    }
+  },
+  "Resources and Currencies": {
+    "Core Currencies": {},
+    "Planetary Resources": {},
+    "Open World Gems": {},
+    "Open World Fish": {},
+    "Dojo Research Mats": {}
+  },
+  "Relics and Void": {
+    "Relic Eras": {},
+    "Refinement Levels": {},
+    "Mission Terms": {},
+    "Reward Tiers": {}
+  },
+  "Combat Mechanics": {
+    "Base Elements": {},
+    "Combined Elements": {},
+    "Physical Damage": {},
+    "Core Stats": {}
+  },
+  "UI and Foundry": {
+    "Crafting Terms": {},
+    "Modding Terms": {},
+    "Star Chart": {}
+  }
+}

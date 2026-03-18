@@ -1,0 +1,1 @@
+"""Dictionary data loader module."""
